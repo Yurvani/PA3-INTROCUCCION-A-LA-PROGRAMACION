@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pregunta 4</title>
+    <link rel="stylesheet" href="Promedio_de_Notas.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cause:wght@100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <h1>Calculadora de Promedio</h1>
+
+        <p>
+            Ingrese las notas una por una.
+        </p>
+
+        <p>
+            Cuando termine de ingresar notas,
+            escriba -1 y luego presione
+            "Calcular Promedio".
+        </p>
+
+        <hr>
+
+        <div id="estado">
+
+            Notas ingresadas:
+
+            <br><br>
+
+            Suma: 0
+
+            <br>
+
+            Cantidad de Notas: 0
+
+        </div>
+
+        <br>
+
+        <input type="number" id="nota">
+
+        <br><br>
+
+        <button onclick="agregarNota()">
+            Agregar Nota
+        </button>
+
+        <button onclick="calcularPromedio()">
+            Calcular Promedio
+        </button>
+
+        <br><br>
+
+        <div id="resultado"></div>
+
+    </div>
+
+    <script src="Promedio_de_Notas.js"></script>
+
+</body>
+</html>

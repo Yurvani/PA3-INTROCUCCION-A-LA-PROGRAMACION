@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pregunta 1</title>
+    <link rel="stylesheet" href="Tablas_de_multiplicar.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cause:wght@100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Tabla de Multiplicar</h1>
+        <p>Bienvenido al programa de tablas de multiplicar.</p>
+        <p>
+            Ingrese un número del 1 al 12 para visualizar
+            su tabla de multiplicar completa.
+        </p>
+        
+        <hr>
+
+        <input type="number" id="numero" min="1" max="12">
+        
+        <button onclick="generar()">
+            Generar Tabla
+        </button>
+        
+        <div id="resultado"></div>
+    </div>
+    <script src="Tablas_de_multiplicar.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,117 @@
+body{
+    font-family: "Cause";
+    background: linear-gradient(
+        135deg,
+        #0F172A,
+        #1E1B4B,
+        #312E81
+    );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.contenedor{
+    width: 800px;
+    text-align: center;
+}
+
+h1{
+    font-family: "Cherry Bomb One";
+    font-size: 50px;
+    font-weight: 400;
+
+    color: #C084FC;
+
+    text-shadow:
+    0 0 10px rgba(192,132,252,0.4);
+}
+
+p{
+    color: #E5E7EB;
+    font-size: 18px;
+    width: 70%;
+    margin: auto;
+}
+
+hr{
+    border: none;
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        #A855F7,
+        #EC4899,
+        #3B82F6
+    );
+
+    width: 60%;
+    margin: 25px auto;
+}
+
+input{
+    width: 180px;
+    padding: 12px;
+    font-size: 18px;
+    text-align: center;
+
+    border-radius: 12px;
+
+    border: 2px solid #A855F7;
+
+    background-color: #111827;
+
+    color: white;
+}
+
+button{
+    padding: 12px 20px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(
+        90deg,
+        #A855F7,
+        #EC4899
+    );
+
+    color: white;
+
+    font-family: "Cause";
+    font-size: 16px;
+
+    cursor: pointer;
+
+    margin-left: 10px;
+
+    transition: 0.3s;
+}
+
+button:hover{
+
+    transform: scale(1.05);
+
+    box-shadow:
+    0 0 15px #A855F7,
+    0 0 25px #EC4899;
+
+}
+
+#contador{
+
+    margin-top: 50px;
+
+    font-size: 120px;
+
+    font-weight: bold;
+
+    color: #C084FC;
+
+    text-shadow:
+    0 0 10px rgba(192,132,252,0.5),
+    0 0 20px rgba(192,132,252,0.3);
+
+}
